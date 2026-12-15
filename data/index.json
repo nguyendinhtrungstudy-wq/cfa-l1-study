@@ -1,0 +1,818 @@
+{
+ "topics": [
+  {
+   "id": 1,
+   "en": "Quantitative Methods",
+   "vi": "Phương pháp định lượng",
+   "modules": [
+    {
+     "id": "T1M1",
+     "module": 1,
+     "title_en": "Rates and Returns",
+     "title_vi": "Lãi suất và Tỷ suất sinh lợi",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M2",
+     "module": 2,
+     "title_en": "Time Value of Money in Finance",
+     "title_vi": "Giá trị theo thời gian của tiền trong tài chính",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T1M3",
+     "module": 3,
+     "title_en": "Statistical Measures of Asset Returns",
+     "title_vi": "Các Thống kê Đo lường Lợi nhuận Tài sản",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M4",
+     "module": 4,
+     "title_en": "Probability Trees and Conditional Expectations",
+     "title_vi": "Cây xác suất và Kỳ vọng có điều kiện",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M5",
+     "module": 5,
+     "title_en": "Portfolio Mathematics",
+     "title_vi": "Toán học danh mục đầu tư",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M6",
+     "module": 6,
+     "title_en": "Simulation Methods",
+     "title_vi": "Phương pháp mô phỏng",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M7",
+     "module": 7,
+     "title_en": "Estimation and Inference",
+     "title_vi": "Ước lượng và Suy diễn Thống kê",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M8",
+     "module": 8,
+     "title_en": "Hypothesis Testing",
+     "title_vi": "Kiểm định giả thuyết",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M9",
+     "module": 9,
+     "title_en": "Parametric and Non-Parametric Tests of Independence",
+     "title_vi": "Kiểm định tham số và phi tham số về tính độc lập",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M10",
+     "module": 10,
+     "title_en": "Simple Linear Regression",
+     "title_vi": "Hồi quy tuyến tính đơn biến",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T1M11",
+     "module": 11,
+     "title_en": "Introduction to Big Data Techniques",
+     "title_vi": "Giới thiệu về các kỹ thuật Big Data",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "en": "Economics",
+   "vi": "Kinh tế học",
+   "modules": [
+    {
+     "id": "T2M1",
+     "module": 1,
+     "title_en": "The Firm and Market Structures",
+     "title_vi": "Doanh nghiệp và Cấu trúc Thị trường",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T2M2",
+     "module": 2,
+     "title_en": "Understanding Business Cycles",
+     "title_vi": "Hiểu về chu kỳ kinh tế",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T2M3",
+     "module": 3,
+     "title_en": "Fiscal Policy",
+     "title_vi": "Chính sách tài khóa",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T2M4",
+     "module": 4,
+     "title_en": "Monetary Policy",
+     "title_vi": "Chính sách tiền tệ",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T2M5",
+     "module": 5,
+     "title_en": "Introduction to Geopolitics",
+     "title_vi": "Giới thiệu về Địa chính trị",
+     "cards": 18,
+     "quiz": 14
+    },
+    {
+     "id": "T2M6",
+     "module": 6,
+     "title_en": "International Trade",
+     "title_vi": "Thương mại quốc tế",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T2M7",
+     "module": 7,
+     "title_en": "Capital Flows and the FX Market",
+     "title_vi": "Dòng vốn và Thị trường Ngoại hối",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T2M8",
+     "module": 8,
+     "title_en": "Exchange Rate Calculations",
+     "title_vi": "Tính toán tỷ giá hối đoái",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "en": "Financial Statement Analysis",
+   "vi": "Phân tích báo cáo tài chính",
+   "modules": [
+    {
+     "id": "T3M1",
+     "module": 1,
+     "title_en": "Introduction to Financial Statement Analysis",
+     "title_vi": "Giới thiệu Phân tích Báo cáo Tài chính",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M2",
+     "module": 2,
+     "title_en": "Analyzing Income Statements",
+     "title_vi": "Phân tích báo cáo kết quả hoạt động kinh doanh",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M3",
+     "module": 3,
+     "title_en": "Analyzing Balance Sheets",
+     "title_vi": "Phân tích Bảng cân đối kế toán",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M4",
+     "module": 4,
+     "title_en": "Analyzing Statements of Cash Flows I",
+     "title_vi": "Phân tích Báo cáo Lưu chuyển Tiền tệ I",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M5",
+     "module": 5,
+     "title_en": "Analyzing Statements of Cash Flows II",
+     "title_vi": "Phân tích Báo cáo Lưu chuyển Tiền tệ II",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T3M6",
+     "module": 6,
+     "title_en": "Analysis of Inventories",
+     "title_vi": "Phân tích hàng tồn kho",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T3M7",
+     "module": 7,
+     "title_en": "Analysis of Long-Term Assets",
+     "title_vi": "Phân tích tài sản dài hạn",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M8",
+     "module": 8,
+     "title_en": "Topics in Long-Term Liabilities and Equity",
+     "title_vi": "Các chủ đề về Nợ dài hạn và Vốn chủ sở hữu",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M9",
+     "module": 9,
+     "title_en": "Analysis of Income Taxes",
+     "title_vi": "Phân tích Thuế Thu nhập Doanh nghiệp",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T3M10",
+     "module": 10,
+     "title_en": "Financial Reporting Quality",
+     "title_vi": "Chất lượng Báo cáo Tài chính",
+     "cards": 18,
+     "quiz": 15
+    },
+    {
+     "id": "T3M11",
+     "module": 11,
+     "title_en": "Financial Analysis Techniques",
+     "title_vi": "Các kỹ thuật phân tích tài chính",
+     "cards": 18,
+     "quiz": 14
+    },
+    {
+     "id": "T3M12",
+     "module": 12,
+     "title_en": "Introduction to Financial Statement Modeling",
+     "title_vi": "Giới thiệu về Mô hình hóa Báo cáo Tài chính",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "en": "Corporate Issuers",
+   "vi": "Doanh nghiệp phát hành",
+   "modules": [
+    {
+     "id": "T4M1",
+     "module": 1,
+     "title_en": "Organizational Forms, Corporate Issuer Features, and Ownership",
+     "title_vi": "Các hình thức tổ chức doanh nghiệp, đặc điểm nhà phát hành doanh nghiệp và quyền sở hữu",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T4M2",
+     "module": 2,
+     "title_en": "Investors and Other Stakeholders",
+     "title_vi": "Nhà đầu tư và các bên liên quan khác",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T4M3",
+     "module": 3,
+     "title_en": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+     "title_vi": "Quản trị doanh nghiệp: Xung đột, Cơ chế, Rủi ro và Lợi ích",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T4M4",
+     "module": 4,
+     "title_en": "Working Capital and Liquidity",
+     "title_vi": "Vốn lưu động và Thanh khoản",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T4M5",
+     "module": 5,
+     "title_en": "Capital Investments and Capital Allocation",
+     "title_vi": "Đầu tư vốn và Phân bổ vốn",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T4M6",
+     "module": 6,
+     "title_en": "Capital Structure",
+     "title_vi": "Cấu trúc vốn",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T4M7",
+     "module": 7,
+     "title_en": "Business Models",
+     "title_vi": "Mô hình Kinh doanh",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "en": "Equity Investments",
+   "vi": "Đầu tư cổ phiếu",
+   "modules": [
+    {
+     "id": "T5M1",
+     "module": 1,
+     "title_en": "Market Organization and Structure",
+     "title_vi": "Tổ chức và Cấu trúc Thị trường Tài chính",
+     "cards": 18,
+     "quiz": 15
+    },
+    {
+     "id": "T5M2",
+     "module": 2,
+     "title_en": "Security Market Indexes",
+     "title_vi": "Chỉ số thị trường chứng khoán",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T5M3",
+     "module": 3,
+     "title_en": "Market Efficiency",
+     "title_vi": "Hiệu quả thị trường",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T5M4",
+     "module": 4,
+     "title_en": "Overview of Equity Securities",
+     "title_vi": "Tổng quan về Chứng khoán Vốn",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T5M5",
+     "module": 5,
+     "title_en": "Company Analysis: Past and Present",
+     "title_vi": "Phân tích doanh nghiệp: Quá khứ và Hiện tại",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T5M6",
+     "module": 6,
+     "title_en": "Industry and Competitive Analysis",
+     "title_vi": "Phân tích Ngành và Cạnh tranh",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T5M7",
+     "module": 7,
+     "title_en": "Company Analysis: Forecasting",
+     "title_vi": "Phân tích công ty: Dự báo kết quả tài chính",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T5M8",
+     "module": 8,
+     "title_en": "Equity Valuation: Concepts and Basic Tools",
+     "title_vi": "Định giá cổ phiếu: Các khái niệm và công cụ cơ bản",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "en": "Fixed Income",
+   "vi": "Thu nhập cố định",
+   "modules": [
+    {
+     "id": "T6M1",
+     "module": 1,
+     "title_en": "Fixed-Income Instrument Features",
+     "title_vi": "Đặc điểm của công cụ thu nhập cố định",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M2",
+     "module": 2,
+     "title_en": "Fixed-Income Cash Flows and Types",
+     "title_vi": "Dòng tiền và các loại công cụ thu nhập cố định",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M3",
+     "module": 3,
+     "title_en": "Fixed-Income Issuance and Trading",
+     "title_vi": "Phát hành và Giao dịch Trái phiếu",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M4",
+     "module": 4,
+     "title_en": "Fixed-Income Markets for Corporate Issuers",
+     "title_vi": "Thị trường thu nhập cố định dành cho các tổ chức phát hành là doanh nghiệp",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M5",
+     "module": 5,
+     "title_en": "Fixed-Income Markets for Government Issuers",
+     "title_vi": "Thị trường thu nhập cố định dành cho nhà phát hành chính phủ",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M6",
+     "module": 6,
+     "title_en": "Fixed-Income Bond Valuation: Prices and Yields",
+     "title_vi": "Định giá trái phiếu thu nhập cố định: Giá và Lợi suất",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M7",
+     "module": 7,
+     "title_en": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+     "title_vi": "Đo lường Lợi suất và Chênh lệch Lợi suất đối với Trái phiếu Lãi suất Cố định",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M8",
+     "module": 8,
+     "title_en": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+     "title_vi": "Các Thước đo Lợi suất và Chênh lệch Lợi suất cho Công cụ Lãi suất Thả nổi",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M9",
+     "module": 9,
+     "title_en": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+     "title_vi": "Cấu trúc kỳ hạn của lãi suất: Đường cong Spot, Par và Forward",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M10",
+     "module": 10,
+     "title_en": "Interest Rate Risk and Return",
+     "title_vi": "Rủi ro và Lợi suất Lãi suất",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T6M11",
+     "module": 11,
+     "title_en": "Yield-Based Bond Duration Measures and Properties",
+     "title_vi": "Các thước đo thời gian đáo hạn và tính chất dựa trên lợi suất của trái phiếu",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M12",
+     "module": 12,
+     "title_en": "Yield-Based Bond Convexity and Portfolio Properties",
+     "title_vi": "Độ lồi của trái phiếu dựa trên lợi suất và các đặc tính của danh mục đầu tư",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M13",
+     "module": 13,
+     "title_en": "Curve-Based and Empirical Fixed-Income Risk Measures",
+     "title_vi": "Các thước đo rủi ro trái phiếu dựa trên đường cong và thực nghiệm",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M14",
+     "module": 14,
+     "title_en": "Credit Risk",
+     "title_vi": "Rủi ro tín dụng",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T6M15",
+     "module": 15,
+     "title_en": "Credit Analysis for Government Issuers",
+     "title_vi": "Phân tích tín dụng đối với các tổ chức phát hành là chính phủ",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M16",
+     "module": 16,
+     "title_en": "Credit Analysis for Corporate Issuers",
+     "title_vi": "Phân tích tín dụng đối với các tổ chức phát hành phi tài chính",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T6M17",
+     "module": 17,
+     "title_en": "Fixed-Income Securitization",
+     "title_vi": "Chứng khoán hóa thu nhập cố định",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M18",
+     "module": 18,
+     "title_en": "Asset-Backed Security (ABS) Instrument and Market Features",
+     "title_vi": "Công cụ và Đặc điểm Thị trường Chứng khoán Bảo đảm bằng Tài sản (ABS)",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T6M19",
+     "module": 19,
+     "title_en": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+     "title_vi": "Đặc điểm công cụ và thị trường chứng khoán bảo đảm bằng thế chấp (MBS)",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "en": "Derivatives",
+   "vi": "Phái sinh",
+   "modules": [
+    {
+     "id": "T7M1",
+     "module": 1,
+     "title_en": "Derivative Instrument and Derivative Market Features",
+     "title_vi": "Công cụ phái sinh và Các đặc điểm của thị trường phái sinh",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T7M2",
+     "module": 2,
+     "title_en": "Forward Commitment and Contingent Claim Features and Instruments",
+     "title_vi": "Đặc điểm và Công cụ của Cam kết Kỳ hạn và Quyền chọn Điều kiện",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T7M3",
+     "module": 3,
+     "title_en": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+     "title_vi": "Lợi ích, Rủi ro của Phái sinh và Mục đích sử dụng của Tổ chức phát hành và Nhà đầu tư",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T7M4",
+     "module": 4,
+     "title_en": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+     "title_vi": "Arbitrage, Replication và Chi phí nắm giữ trong định giá phái sinh",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T7M5",
+     "module": 5,
+     "title_en": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
+     "title_vi": "Định giá và Giá trị của Hợp đồng Kỳ hạn và Tài sản có Kỳ hạn Khác nhau",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T7M6",
+     "module": 6,
+     "title_en": "Pricing and Valuation of Futures Contracts",
+     "title_vi": "Định giá và Giá trị của Hợp đồng Tương lai",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T7M7",
+     "module": 7,
+     "title_en": "Pricing and Valuation of Interest Rates and Other Swaps",
+     "title_vi": "Định giá và Đo lường Giá trị của Hợp đồng Hoán đổi Lãi suất và các Hoán đổi Khác",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T7M8",
+     "module": 8,
+     "title_en": "Pricing and Valuation of Options",
+     "title_vi": "Định giá và Đánh giá Quyền chọn",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T7M9",
+     "module": 9,
+     "title_en": "Option Replication Using Put–Call Parity",
+     "title_vi": "Mô phỏng quyền chọn sử dụngangang ngang Put-Call Parity",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T7M10",
+     "module": 10,
+     "title_en": "Valuing a Derivative Using a One-Period Binomial Model",
+     "title_vi": "Định giá công cụ phái sinh bằng mô hình nhị thức một kỳ",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "en": "Alternative Investments",
+   "vi": "Đầu tư thay thế",
+   "modules": [
+    {
+     "id": "T8M1",
+     "module": 1,
+     "title_en": "Alternative Investment Features, Methods, and Structures",
+     "title_vi": "Các đặc điểm, phương thức và cấu trúc đầu tư thay thế",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T8M2",
+     "module": 2,
+     "title_en": "Alternative Investment Performance and Returns",
+     "title_vi": "Hiệu suất và Lợi nhuận Đầu tư Thay thế",
+     "cards": 14,
+     "quiz": 10
+    },
+    {
+     "id": "T8M3",
+     "module": 3,
+     "title_en": "Investments in Private Capital: Equity and Debt",
+     "title_vi": "Đầu tư vào vốn tư nhân: Cổ phiếu và Trái phiếu",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T8M4",
+     "module": 4,
+     "title_en": "Real Estate and Infrastructure",
+     "title_vi": "Bất động sản và Hạ tầng",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T8M5",
+     "module": 5,
+     "title_en": "Natural Resources",
+     "title_vi": "Tài nguyên thiên nhiên",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T8M6",
+     "module": 6,
+     "title_en": "Hedge Funds",
+     "title_vi": "Quỹ đầu cơ (Hedge Funds)",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T8M7",
+     "module": 7,
+     "title_en": "Introduction to Digital Assets",
+     "title_vi": "Giới thiệu về Tài sản Kỹ thuật số",
+     "cards": 14,
+     "quiz": 11
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "en": "Portfolio Management",
+   "vi": "Quản lý danh mục",
+   "modules": [
+    {
+     "id": "T9M1",
+     "module": 1,
+     "title_en": "Portfolio Risk and Return: Part I",
+     "title_vi": "Rủi ro và Lợi nhuận Danh mục đầu tư: Phần I",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T9M2",
+     "module": 2,
+     "title_en": "Portfolio Risk and Return: Part II",
+     "title_vi": "Rủi ro và Lợi suất Danh mục đầu tư: Phần II",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T9M3",
+     "module": 3,
+     "title_en": "Portfolio Management: An Overview",
+     "title_vi": "Tổng quan về Quản lý danh mục đầu tư",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T9M4",
+     "module": 4,
+     "title_en": "Basics of Portfolio Planning and Construction",
+     "title_vi": "Cơ bản về Lập kế hoạch và Xây dựng Danh mục đầu tư",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T9M5",
+     "module": 5,
+     "title_en": "The Behavioral Biases of Individuals",
+     "title_vi": "Các sai lệch tâm lý hành vi của cá nhân",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T9M6",
+     "module": 6,
+     "title_en": "Introduction to Risk Management",
+     "title_vi": "Giới thiệu về Quản trị Rủi ro",
+     "cards": 18,
+     "quiz": 15
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "en": "Ethical and Professional Standards",
+   "vi": "Đạo đức & Chuẩn mực nghề nghiệp",
+   "modules": [
+    {
+     "id": "T10M1",
+     "module": 1,
+     "title_en": "Ethics and Trust in the Investment Profession",
+     "title_vi": "Đạo đức và Niềm tin trong Ngành Quản lý Đầu tư",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T10M2",
+     "module": 2,
+     "title_en": "Code of Ethics and Standards of Professional Conduct",
+     "title_vi": "Quy tắc đạo đức và Tiêu chuẩn hành vi nghề nghiệp",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T10M3",
+     "module": 3,
+     "title_en": "Guidance for Standards I–VII",
+     "title_vi": "Hướng dẫn cho các Tiêu chuẩn từ I đến VII",
+     "cards": 18,
+     "quiz": 14
+    },
+    {
+     "id": "T10M4",
+     "module": 4,
+     "title_en": "Introduction to the Global Investment Performance Standards (GIPS)",
+     "title_vi": "Nhập môn Tiêu chuẩn Hiệu suất Đầu tư Toàn cầu (GIPS)",
+     "cards": 14,
+     "quiz": 11
+    },
+    {
+     "id": "T10M5",
+     "module": 5,
+     "title_en": "Ethics Application",
+     "title_vi": "Ứng dụng Đạo đức (Ethics Application)",
+     "cards": 14,
+     "quiz": 10
+    }
+   ]
+  }
+ ]
+}
